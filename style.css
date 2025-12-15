@@ -1,0 +1,140 @@
+/* Basic Reset and Setup */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+/* Background changes to a dark color */
+body {
+    background: #121212; /* Very Dark Gray */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Quiz Container remains slightly lighter than the body */
+.quiz-container {
+    background: #1e1e1e; /* Darker Gray for the container */
+    width: 90%;
+    max-width: 600px;
+    border-radius: 10px;
+    padding: 30px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+}
+
+.quiz-container h1 {
+    font-size: 28px;
+    font-weight: 600;
+    border-bottom: 2px solid #555; /* Lighter border */
+    padding-bottom: 15px;
+    margin-bottom: 25px;
+    text-align: center;
+    color: #ffffff; /* White text for the title */
+}
+
+/* Question Styling */
+#question {
+    font-size: 20px;
+    font-weight: 500;
+    margin-bottom: 25px;
+    color: #00bcd4; /* Accent color (Cyan/Aqua) for visibility */
+}
+
+/* Answer Buttons */
+#answer-buttons {
+    display: grid;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.btn {
+    background: #2c2c2c; /* Dark button background */
+    color: #ffffff; /* White text on buttons */
+    font-weight: 500;
+    border: 1px solid #444; /* Subtle border */
+    padding: 12px;
+    text-align: left;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.3s;
+    font-size: 16px;
+}
+
+.btn:hover:not([disabled]) {
+    background: #3a3a3a; /* Slightly lighter hover state */
+}
+
+.btn:disabled {
+    cursor: not-allowed;
+}
+
+/* Correct/Incorrect feedback classes */
+.btn.correct {
+    background: #4caf50; /* Green (Still visible) */
+    color: #1e1e1e;
+}
+
+.btn.incorrect {
+    background: #f44336; /* Red (Still visible) */
+    color: #1e1e1e;
+}
+
+/* Explanation Styling (Added to support the previous change) */
+#explanation-text {
+    margin-top: 15px;
+    padding: 10px;
+    background-color: #2c2c2c !important; /* Darker background for explanation */
+    border-left: 5px solid #00bcd4 !important; /* Accent color border */
+    font-size: 14px;
+    color: #e0e0e0; /* Light gray text for the explanation */
+}
+
+/* Next Button */
+#next-btn {
+    background: #00bcd4; /* Accent color for the primary action button */
+    color: #1e1e1e; /* Dark text for contrast */
+    font-weight: 600;
+    width: 150px;
+    border: 0;
+    padding: 12px;
+    margin: 20px auto 0;
+    display: none;
+    cursor: pointer;
+    border-radius: 6px;
+    transition: background 0.3s;
+}
+
+#next-btn:hover {
+    background: #00a0b2;
+}
+/* Styling for Code Snippets (Highly Recommended for Dark Theme) */
+.quiz-container pre {
+    /* Container/Background */
+    background-color: #24292e; /* GitHub Dark Background */
+    color: #e6edf3; /* Light text for high contrast */
+    
+    /* Layout */
+    padding: 15px;
+    margin: 15px 0 25px 0; /* Extra margin below to separate from buttons */
+    border-radius: 8px;
+    overflow-x: auto; /* Ensures long lines can be scrolled horizontally */
+    
+    /* Typography */
+    font-family: 'Consolas', 'Courier New', monospace; /* Monospace font is key */
+    font-size: 14px;
+    line-height: 1.5;
+    white-space: pre-wrap; /* Allows lines to wrap if needed */
+    
+    /* Border and Shadow */
+    border: 1px solid #444c56; /* Subtle border for definition */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.5); /* Lifted appearance */
+}
+
+/* Optional: Make keywords look slightly different for better code scanning */
+.quiz-container pre code {
+    /* You would need to add syntax highlighting via JS for this to work perfectly, 
+       but we keep the general style clean here. */
+}
